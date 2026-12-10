@@ -310,3 +310,8 @@ Replace placeholders with actual values from **Supabase** and **Google Cloud Con
 - Visualize improvement trends
 - Document milestone achievements            
 
+
+## 📍 License
+
+This project is licensed under the GNU General Public License v3.0.
+See the [LICENSE](LICENSE) file for details.
